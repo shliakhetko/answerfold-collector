@@ -92,6 +92,10 @@ To run this repository's tests against the package, set `ANSWERFOLD_STUDY_DATA` 
 
 Comments in the analysis code that cite "Notion Part 3.x" point to the private planning document of that study; its frozen content is `docs/EXPERIMENT.md` in the Zenodo package.
 
+## Used in
+
+- [Answerfold Study 01](https://answerfold.com/research/ai-receptionists-2026-08/): how ChatGPT, Google AI Mode, Gemini and Claude answer buyer questions about AI receptionist software (data collected August 2026).
+
 ## Tests
 
 ```
